@@ -1,0 +1,8 @@
+numpy
+matplotlib
+mendeleev
+pandas
+astropy
+dust_extinction
+gala
+astroquery
